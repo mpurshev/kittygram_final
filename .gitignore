@@ -147,6 +147,8 @@ dmypy.json
 
 # папки со статикой и медиа
 media/
+backend/staticfiles/
 
 # Others
 node_modules
+/Kittygram-report.docx
